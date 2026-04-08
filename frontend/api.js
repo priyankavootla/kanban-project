@@ -1,5 +1,5 @@
 ﻿(function attachApiClient(windowObject) {
-  const fallbackLocalApi = "http://";
+  const fallbackLocalApi = "https://";
   const configuredApiBase =
     windowObject.KANBAN_API_BASE_URL || fallbackLocalApi;
 
